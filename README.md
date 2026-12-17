@@ -14,6 +14,7 @@ I write code with AI (Claude) as my pair programmer. I define the business rules
 ## Featured
 
 - **[choca-landing](https://github.com/ClaraMariaDS/choca-landing)**: WordPress plugin that turns an Elementor page into a guided single-product sales landing for WooCommerce, with a variant assistant, color swatches, a sticky mobile bar and WhatsApp with context.
+- **[confluencia-studio](https://github.com/ClaraMariaDS/confluencia-studio)**: website for Confluencia, my web and brand studio, built with React 19, Vite and React Router, deployed on Firebase. [Live site](https://confluencia-studio.web.app/).
 - **[Alkemy OT103](https://github.com/alkemyTech/OT103-Client)**: team React project built with Scrum during the Alkemy accelerator.
 
 ## Right now
